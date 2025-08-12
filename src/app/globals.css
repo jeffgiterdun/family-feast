@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fffdf8;
+  --foreground: #1f2937;
 }
 
 @theme inline {
@@ -12,15 +12,9 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
+  /* Fun, colorful light background */
+  background: linear-gradient(135deg, #fff4d9 0%, #ffe1f0 40%, #e0f7ff 100%) fixed;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
